@@ -1,18 +1,23 @@
-
 import 'package:flutter/material.dart';
 
 class AppColors {
-  // Light Theme Colors
-  static const Color primaryLight = Colors.deepPurple;
-  static const Color accentLight = Colors.amber;
-  static const Color backgroundLight = Color(0xFFF5F5F5);
-  static const Color cardLight = Colors.white;
-  static const Color textLight = Colors.black;
+  // ================= PRIMARY =================
+  static const Color primaryLight = Color(0xFF6C63FF);
+  static const Color primaryDark = Color(0xFF8B80FF);
 
-  // Dark Theme Colors
-  static const Color primaryDark = Colors.deepPurpleAccent;
-  static const Color accentDark = Colors.amberAccent;
+  // ================= BACKGROUND =================
+  static const Color backgroundLight = Color(0xFFF5F6FA);
   static const Color backgroundDark = Color(0xFF121212);
+
+  // ================= CARD =================
+  static const Color cardLight = Color(0xFFFFFFFF);
   static const Color cardDark = Color(0xFF1E1E1E);
-  static const Color textDark = Colors.white;
+
+  // ================= TEXT (optional) =================
+  static const Color textLight = Color(0xFF1C1C1C);
+  static const Color textDark = Color(0xFFEAEAEA);
+
+  // ================= ACCENT (optional) =================
+  static const Color accentLight = Color(0xFF00C2FF);
+  static const Color accentDark = Color(0xFF4DD6FF);
 }
