@@ -1,5 +1,5 @@
-
 import 'package:flutter/material.dart';
+import 'package:rank_rusher/src/admin/screens/admin_home_screen.dart';
 import 'package:rank_rusher/src/auth/screens/signup_screen.dart';
 import 'package:rank_rusher/src/auth/services/auth_service.dart';
 import 'package:rank_rusher/src/user/screens/home_screen.dart';
@@ -27,13 +27,18 @@ class _LoginScreenState extends State<LoginScreen> {
       password: _passwordController.text,
     );
 
-    if (result == 'Success') {
+    if (result == 'admin') {
+      navigator.pushReplacement(
+        MaterialPageRoute(builder: (context) => const AdminHomeScreen()),
+      );
+    } else if (result == 'user') {
       navigator.pushReplacement(
         MaterialPageRoute(builder: (context) => const HomeScreen()),
       );
     } else {
       scaffoldMessenger.showSnackBar(
-        SnackBar(content: Text(result ?? 'An error occurred')),);
+        SnackBar(content: Text(result ?? 'An error occurred')),
+      );
     }
   }
 
