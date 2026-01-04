@@ -1,6 +1,6 @@
 {
-    "name": "myapp",
-    "short_name": "myapp",
+    "name": "rank_rusher",
+    "short_name": "rank_rusher",
     "start_url": ".",
     "display": "standalone",
     "background_color": "#0175C2",

@@ -1,4 +1,4 @@
-# myapp
+# rank_rusher
 
 A new Flutter project.
 
